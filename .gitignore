@@ -2,3 +2,6 @@
 .claude
 agent
 skills-lock.json
+
+# Original project media is kept locally; publish optimized derivatives.
+/docs/projets/

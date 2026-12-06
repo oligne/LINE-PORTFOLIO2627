@@ -24,19 +24,19 @@ const VideoScreen = (() => {
   const states = [
     {
       name: 'state1',
-      videoSrc: './docs/vid01HP.mov',
+      videoSrc: './docs/optimized/vid01HP.mov.mp4',
       titleKey: 'homeVideoState1Title',
       descriptionKey: 'homeVideoState1Description'
     },
     {
       name: 'state2',
-      videoSrc: './docs/vid02HP.mp4',
+      videoSrc: './docs/optimized/vid02HP.mp4.mp4',
       titleKey: 'homeVideoState2Title',
       descriptionKey: 'homeVideoState2Description'
     },
     {
       name: 'state3',
-      videoSrc: './docs/vid03HP.mp4',
+      videoSrc: './docs/optimized/vid03HP.mp4.mp4',
       titleKey: 'homeVideoState3Title',
       descriptionKey: 'homeVideoState3Description'
     }

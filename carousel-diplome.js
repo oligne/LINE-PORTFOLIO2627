@@ -7,21 +7,21 @@ const PortfolioCarousels = (() => {
       id: 'windows-carousel-section',
       labelKey: 'carouselWindowsAltLabel',
       images: [
-        { src: './docs/windows/JOUSSETColine_rendu3D_01.png', width: 449, height: 590 },
-        { src: './docs/windows/JOUSSETColine_rendu3D_02.png', width: 420, height: 592 },
-        { src: './docs/windows/JOUSSETColine_rendu3D_03.png', width: 955, height: 588 },
-        { src: './docs/windows/JOUSSETColine_rendu3D_04.png', width: 480, height: 587 },
-        { src: './docs/windows/JOUSSETColine_rendu3D_05.png', width: 483, height: 592 }
+        { src: './docs/projets_opti/ubiquité_02.png.webp', width: 449, height: 590 },
+        { src: './docs/projets_opti/ubiquité_03.png.webp', width: 420, height: 592 },
+        { src: './docs/projets_opti/ubiquité_04.png.webp', width: 955, height: 588 },
+        { src: './docs/projets_opti/ubiquité_05.png.webp', width: 480, height: 587 },
+        { src: './docs/projets_opti/ubiquité_06.png.webp', width: 483, height: 592 }
       ]
     },
     {
       id: 'carousel-section',
       label: 'Diplome project',
       images: [
-        { src: './docs/proj_diplome/JOUSSETColine_photo_03.png', width: 2406, height: 1600 },
-        { src: './docs/proj_diplome/JOUSSETColine_photo_04.png', width: 2605, height: 1630 },
-        { src: './docs/proj_diplome/JOUSSETColine_photo_06.png', width: 1600, height: 2406 },
-        { src: './docs/proj_diplome/JOUSSETColine_photo_07.png', width: 1368, height: 1948 }
+        { src: './docs/projets_opti/windows_01.png.webp', width: 2406, height: 1600 },
+        { src: './docs/projets_opti/windows_02.png.webp', width: 2605, height: 1630 },
+        { src: './docs/projets_opti/windows_03.png.webp', width: 1600, height: 2406 },
+        { src: './docs/projets_opti/windows_04.png.webp', width: 1368, height: 1948 }
       ]
     }
   ];

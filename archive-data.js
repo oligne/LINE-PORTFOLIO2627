@@ -34,12 +34,12 @@
       throw new Error('SheetJS is required to read archive_project_database_template.xlsx');
     }
 
-    const response = await fetch(DATA_URL);
+    const response = await fetch(DATA_URL, { cache: 'no-cache' });
     if (!response.ok) {
       throw new Error(`Unable to load ${DATA_URL}`);
     }
 
-    const workbook = window.XLSX.read(await response.arrayBuffer(), { type: 'array' });
+    const workbook = window.XLSX.read(await response.arrayBuffer(), { type: 'array', cellDates: true });
     const projectRows = sheetRows(workbook, 'Projets');
     const projects = buildProjects(projectRows);
     const links = buildLinks(projectRows, projects);
@@ -77,23 +77,25 @@
         const title = stringValue(row.nom || row.titre);
         const startDate = parseDate(row.date_debut) || dateFromParts(row.annee_debut, row.mois_debut);
         const endDate = parseDate(row.date_fin) || dateFromParts(row.annee_fin, row.mois_fin) || startDate;
-        const year = startDate ? startDate.year : 2026;
+        const year = startDate ? startDate.year : null;
         const id = stringValue(row.id) || slugify(title);
         const category = stringValue(row.categorie);
-        const layout = layoutSeed(row, year, index);
+        const layout = layoutSeed(row, year || 2026, index);
 
         const rawSize = numberValue(row.size) || numberValue(row.point_size) || numberValue(row.taille_point) || 0;
         const size = clamp(Math.round(rawSize) || 0, 0, 3) || 0;
 
         return {
           id,
-          title,
+          title: id === 'matheriautheque' ? 'Itinera Senssum' : title,
           year,
           startDate,
           endDate,
-          date: formatDateRange(startDate, endDate) || String(year),
+          date: formatDateRange(startDate, endDate) || (year ? String(year) : ''),
           type: 'project',
           category,
+          section: normalizeToken(row.section),
+          url: stringValue(row.lien_projet),
           discipline: DISCIPLINES[id] || '',
           researchPath: RESEARCH_PATHS[id] || '',
           pole: normalizePole(category),
@@ -230,9 +232,9 @@
 
   function isGraphProject(row) {
     const title = stringValue(row.nom || row.titre);
-    const category = stringValue(row.categorie).toLowerCase();
-    const include = stringValue(row.inclure_graph).toLowerCase();
-    return stringValue(row.id) && title && include !== 'non' && !category.includes('document');
+    const visibility = normalizeToken(row.visibilite);
+    const hidden = ['hide', 'hidden', 'masquer', 'masque', 'non', 'false', '0'].includes(visibility);
+    return stringValue(row.id) && title && !hidden;
   }
 
   function layoutSeed(row, year, index) {
@@ -340,6 +342,13 @@
   }
 
   function parseDate(value) {
+    if (value instanceof Date && !Number.isNaN(value.getTime())) {
+      return { year: value.getFullYear(), month: value.getMonth() + 1 };
+    }
+    if (typeof value === 'number' && window.XLSX?.SSF) {
+      const date = window.XLSX.SSF.parse_date_code(value);
+      if (date) return { year: date.y, month: date.m };
+    }
     const raw = stringValue(value).toLowerCase();
     if (!raw) return null;
     const match = raw.match(/(20\d{2})(?:[-/\s]+([a-zA-Zéûùôîïàèç]+|\d{1,2}))?/);

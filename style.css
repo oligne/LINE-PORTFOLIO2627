@@ -701,207 +701,6 @@ body {
 }
 
 /* Archive page */
-.archive-document,
-.archive-page {
-  min-height: 100%;
-  overflow: hidden;
-}
-
-.archive-page {
-  color: #111;
-  background: #fff;
-}
-
-.archive-stage {
-  position: relative;
-  width: 100vw;
-  height: 100vh;
-  min-height: 640px;
-  padding: 76px clamp(24px, 4vw, 64px) 58px;
-  display: grid;
-  grid-template-rows: 1fr auto;
-}
-
-.archive-graph-shell {
-  position: relative;
-  min-height: 0;
-}
-
-#archive-graph {
-  position: absolute;
-  inset: 0;
-  cursor: default;
-  overflow: hidden;
-}
-
-#archive-graph:active {
-  cursor: default;
-}
-
-#archive-graph canvas {
-  display: block;
-}
-
-.archive-graph-fallback {
-  display: grid;
-  place-items: center;
-  font-size: 12px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: #aaa;
-}
-
-.archive-map-key {
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  margin: 0;
-  color: #999;
-  font-size: 10px;
-  letter-spacing: 0.04em;
-  pointer-events: none;
-}
-
-.archive-readout {
-  position: absolute;
-  left: 50%;
-  bottom: 0;
-  transform: translateX(-50%);
-  display: none;
-  gap: 1rem;
-  align-items: baseline;
-  pointer-events: none;
-  color: #aaa;
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-#archive-current-year {
-  display: none;
-}
-
-.archive-timeline {
-  position: relative;
-  width: min(980px, 72vw);
-  margin: 34px auto 0;
-  padding-top: 14px;
-}
-
-.archive-ticks {
-  display: grid;
-  grid-template-columns: repeat(84, minmax(0, 1fr));
-  position: relative;
-  align-items: center;
-  height: 16px;
-}
-
-.archive-ticks::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  border-top: 1px solid #dedede;
-  pointer-events: none;
-}
-
-.archive-tick {
-  position: relative;
-  width: 100%;
-  height: 16px;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  cursor: pointer;
-}
-
-.archive-tick::after {
-  content: '';
-  position: absolute;
-  left: 50%;
-  top: 6px;
-  width: 1px;
-  height: 4px;
-  background: #d4d4d4;
-}
-
-.archive-tick.is-visible::after { background: #777; }
-.archive-tick:hover::after, .archive-tick.is-start::after { height: 8px; top: 4px; background: #111; }
-
-.archive-range-handle {
-  position: absolute;
-  top: 22px;
-  width: 9px;
-  height: 9px;
-  padding: 0;
-  border: 0;
-  border-radius: 50%;
-  background: #111;
-  color: transparent;
-  cursor: ew-resize;
-  transform: translate(-50%, -50%);
-  z-index: 2;
-  transition: box-shadow 160ms ease;
-}
-
-.archive-range-handle:hover,
-.archive-range-handle:focus-visible {
-  outline: none;
-  box-shadow: 0 0 0 7px rgba(0, 0, 0, 0.08);
-}
-
-.archive-year-labels {
-  display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  margin-top: 10px;
-  transform: translateX(-3px);
-}
-
-.archive-year-labels button {
-  border: 0;
-  background: transparent;
-  color: #111;
-  font: inherit;
-  font-size: 10px;
-  font-weight: 400;
-  letter-spacing: 0;
-  text-align: left;
-  cursor: pointer;
-}
-
-.archive-year-labels button:not(.is-visible) {
-  color: #d6d6d6;
-}
-
-.archive-year-labels button.is-start {
-  color: #000;
-}
-
-@media (max-width: 780px) {
-  .archive-stage {
-    min-height: 600px;
-    padding: 94px 18px 38px;
-  }
-
-  .archive-timeline {
-    width: calc(100vw - 42px);
-  }
-
-  .archive-ticks {
-    gap: 0;
-  }
-
-  .archive-readout {
-    left: 18px;
-    bottom: 8px;
-    transform: none;
-    flex-direction: column;
-    gap: 0.2rem;
-    align-items: flex-start;
-  }
-}
-
 /* Contact page */
 .contact-page { min-height: 100vh; color: #333; }
 .contact-layout {
@@ -1145,20 +944,307 @@ body {
 
 .project-image-link { display: block; }
 .project-image-link:focus-visible { outline: 1px solid #333; outline-offset: 4px; }
-.archive-project {
-  position: absolute;
-  z-index: 3;
-  top: 100px;
-  right: clamp(24px, 4vw, 64px);
-  width: min(320px, calc(100% - 48px));
-  padding: 24px;
-  background: rgba(255, 255, 255, 0.96);
-  color: #333;
+/* Archive: fixed index and independent, full-height project sheets. */
+.archive-document { scroll-behavior: smooth; scroll-snap-type: y mandatory; scroll-padding-top: 52px; }
+.archive-page { min-height: 100vh; }
+.archive-page { color: #333; background: #fff; }
+.archive-page #site-header { background: transparent; }
+.archive-index { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; }
+.archive-index-content { position: fixed; top: 52px; left: 0; width: 50%; min-width: 0; height: calc(100dvh - 52px); padding: clamp(24px, 5vh, 55px) clamp(24px, 4vw, 64px) 34px; display: flex; flex-direction: column; }
+.archive-index-heading h1 { font: 400 clamp(30px, 3vw, 44px)/.95 'Inter', sans-serif; letter-spacing: .02em; }
+.archive-index-heading p { margin-top: .5rem; color: #aaa; font: 300 15px/1.5 'Inter', sans-serif; letter-spacing: .02em; }
+.archive-list { flex: 1 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto auto minmax(max-content, 1fr); gap: clamp(18px, 3vh, 32px) clamp(30px, 4vw, 64px); align-items: start; }
+.archive-list-research-stack { display: grid; gap: clamp(18px, 3vh, 32px); align-content: start; }
+.archive-list-group[data-section="collectif-scale"] { grid-column: 1; margin-top: 1rem; align-self: end; }
+.archive-list-group-title { margin: 0 0 .65rem; color: #333; font: 400 clamp(18px, 1.8vw, 26px)/1.1 'Afronut', serif; }
+.archive-list-group-title a { color: inherit; text-decoration: none; }
+.archive-list-group-title a:hover, .archive-list-group-title a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
+.archive-list-items { display: block; list-style: none; }
+.archive-list-items li { min-width: 0; }
+.archive-list-items button { padding: clamp(2px, .35vh, 4px) 0; border: 0; background: transparent; color: #777; text-align: left; font: 300 clamp(11px, .95vw, 14px)/1.35 'Inter', sans-serif; letter-spacing: .01em; cursor: pointer; }
+.archive-list-items button:hover, .archive-list-items button:focus-visible, .archive-list-items button[aria-pressed="true"] { color: #222; }
+.archive-list-items button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: 4px; }
+.archive-list-items button:focus-visible { outline: 1px solid #999; outline-offset: 3px; }
+.archive-list-date { color: #aaa; white-space: nowrap; }
+.archive-right-column { position: relative; grid-column: 2; min-width: 0; padding-top: 52px; }
+.archive-preview { height: 100%; margin: 0; padding: 5vh clamp(24px, 5vw, 76px); display: flex; flex-direction: column; justify-content: center; }
+.archive-preview[hidden], .archive-preview-image[hidden], .archive-preview-placeholder[hidden], .archive-detail[hidden] { display: none; }
+.archive-preview-frame { width: 100%; height: min(60vh, 540px); padding: 0; display: flex; align-items: center; justify-content: center; border: 0; background: transparent; cursor: pointer; }
+.archive-preview-frame:focus-visible { outline: 1px solid #999; outline-offset: 4px; }
+.archive-preview-image { width: 100%; height: 100%; object-fit: contain; }
+.archive-preview-placeholder { color: #aaa; font: 300 12px/1.5 'Inter', sans-serif; }
+.archive-preview-caption { margin-top: .8rem; color: #999; font: 300 12px/1.5 'Inter', sans-serif; }
+.archive-detail { --detail-height: calc(100dvh - 52px); position: relative; width: 100%; }
+.archive-detail-close { position: fixed; top: 64px; right: 20px; z-index: 1; width: 36px; height: 36px; border: 0; background: rgba(255,255,255,.92); color: #777; font: 300 24px/1 'Inter', sans-serif; cursor: pointer; }
+.archive-detail-close:focus-visible { outline: 1px solid #999; }
+.archive-detail-section { min-height: var(--detail-height); padding: clamp(38px, 7vh, 72px) clamp(28px, 5vw, 76px); display: flex; align-items: center; scroll-snap-align: start; scroll-snap-stop: always; }
+.archive-detail-section-inner { width: 100%; }
+.archive-detail-visual { margin: 0; width: 100%; }
+.archive-detail-visual img { display: block; width: auto; height: auto; max-width: 100%; max-height: 70vh; object-fit: contain; object-position: left center; }
+.archive-detail-section--intro { align-items: flex-start; padding-top: clamp(30px, 5vh, 55px); }
+.archive-detail-main-visual { height: min(64vh, 720px); display: flex; align-items: flex-end; justify-content: flex-start; }
+.archive-detail-main-visual img { max-height: 100%; }
+.archive-detail-visual figcaption { margin-top: .5rem; color: #999; font: 300 11px/1.5 'Inter', sans-serif; }
+.archive-detail-section h2 { margin-top: .75rem; padding-right: 35px; font: 400 17px/1.3 'Afronut', serif; }
+.archive-detail-text { max-width: 430px; margin-top: 1rem; color: #555; white-space: pre-line; font: 300 13px/1.75 'Inter', sans-serif; }
+.archive-detail-category, .archive-detail-credit { margin-top: .8rem; color: #999; font: 300 12px/1.6 'Inter', sans-serif; }
+.archive-detail-link { display: inline-block; margin-top: 1.5rem; color: #777; font: 300 12px/1.5 'Inter', sans-serif; text-decoration: underline; text-underline-offset: 3px; }
+.archive-detail-link:hover, .archive-detail-link:focus-visible { color: #111; }
+.archive-detail-section--visual { justify-content: center; }
+.archive-detail-section--visual .archive-detail-visual { width: 100%; }
+.archive-detail-blocks { display: grid; width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; align-items: start; }
+.archive-detail-blocks .archive-detail-text { margin: 0; }
+.archive-detail-blocks .is-wide { grid-column: 1 / -1; }
+.archive-detail-blocks .archive-detail-visual img { max-height: 50vh; }
+.archive-detail-related { margin-top: 2rem; color: #888; font: 300 12px/1.6 'Inter', sans-serif; }
+.archive-detail-related button { padding: 0; border: 0; background: none; color: #555; font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+@media (max-width: 780px) {
+  .archive-index { grid-template-columns: 1fr; }
+  .archive-index-content { width: 100%; padding: 30px 18px 40px; overflow-y: auto; }
+  .archive-list { gap: 24px 30px; }
+  .archive-list-items button { font-size: 12px; }
+  .archive-right-column { position: relative; grid-column: 1; width: 100%; padding-top: 52px; pointer-events: none; z-index: 1; }
+  .archive-preview { padding: 0; pointer-events: auto; }
+  .archive-preview-frame { height: 20vh; }
+  .archive-preview-caption { font-size: 10px; }
+  .archive-right-column.detail-open { justify-self: end; width: min(92vw, 520px); background: #fff; box-shadow: -8px 0 25px rgba(0,0,0,.08); pointer-events: auto; z-index: 400; }
+  .archive-detail-section { padding: 38px 28px; }
+  .archive-detail-blocks { grid-template-columns: 1fr; }
+  .archive-detail-blocks .is-wide { grid-column: auto; }
 }
-.archive-project[hidden] { display: none; }
-.archive-project h2 { padding-right: 24px; font: 600 15px/1.4 'Inter', sans-serif; }
-.archive-project-discipline { margin-top: 0.5rem; color: #888; font: 400 10px/1.4 'Inter', sans-serif; letter-spacing: 0.04em; text-transform: uppercase; }
-.archive-project-context { margin-top: 0.6rem; font: italic 300 14px/1.5 'Inter', sans-serif; }
-.archive-project-credit { margin-top: 0.6rem; color: #888; font: 400 11px/1.4 'Inter', sans-serif; }
-.archive-project-close { position: absolute; top: 15px; right: 18px; border: 0; background: none; color: #666; font: 300 24px/1 'Inter', sans-serif; cursor: pointer; }
-.archive-project-close:focus-visible { outline: 1px solid #333; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .archive-document { scroll-behavior: auto; } }
+.archive-detail-nav { position: fixed; z-index: 3; right: 24px; bottom: 20px; display: flex; gap: .75rem; padding: 6px 8px; background: rgba(255,255,255,.9); }
+.archive-detail-nav[hidden] { display: none; }
+.archive-detail-nav button { border: 0; padding: 4px; background: transparent; color: #aaa; font: 300 10px/1 'Inter', sans-serif; cursor: pointer; }
+.archive-detail-nav button[aria-current="step"], .archive-detail-nav button:hover { color: #222; }
+.archive-detail-nav button:focus-visible { outline: 1px solid #777; outline-offset: 3px; }
+
+@media (max-height: 700px) { .archive-index-content { overflow-y: auto; } }
+
+/* Centre the project block within the right-hand half of the screen. */
+.archive-detail-section--intro .archive-detail-section-inner { width: fit-content; max-width: 100%; margin-inline: auto; }
+.archive-detail-main-visual { width: fit-content; max-width: 100%; }
+
+/* The index is the first view; the rest of the project fills the page below. */
+.archive-document { scroll-padding-top: 0; }
+.archive-index { min-height: 100dvh; scroll-snap-align: start; scroll-snap-stop: always; }
+.archive-index-content { position: relative; top: auto; left: auto; width: auto; height: 100dvh; padding-top: calc(52px + clamp(24px, 5vh, 55px)); }
+.archive-right-column { padding-top: 52px; }
+.archive-following { --detail-height: 100dvh; }
+.archive-following .archive-detail-section { min-height: 100dvh; }
+.archive-detail-section--hero { position: relative; width: 100%; padding: 0; overflow: hidden; color: #fff; background: #222; }
+.archive-detail-section--hero .archive-detail-visual { position: absolute; inset: 0; width: 100%; height: 100%; }
+.archive-detail-section--hero .archive-detail-visual img { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: cover; object-position: center; }
+.archive-detail-section--hero .archive-detail-visual figcaption { position: absolute; left: clamp(24px, 4vw, 64px); bottom: 24px; color: #fff; z-index: 1; }
+.archive-hero-copy { position: relative; z-index: 1; align-self: flex-start; width: min(390px, 35%); margin: clamp(100px, 15vh, 150px) clamp(36px, 8vw, 140px) 50px auto; color: #fff; }
+.archive-detail-section--hero .archive-hero-copy h2 { margin: 0; color: inherit; }
+.archive-hero-description { margin-top: .8rem; color: inherit; white-space: pre-line; font: 300 13px/1.65 'Inter', sans-serif; }
+.archive-following .archive-detail-section--flexible, .archive-following .archive-detail-section--visual { padding: clamp(60px, 10vh, 100px) clamp(36px, 10vw, 160px); }
+.archive-following .archive-detail-blocks { max-width: 1100px; margin-inline: auto; gap: clamp(28px, 4vw, 70px); }
+.archive-following .archive-detail-section--visual .archive-detail-visual { width: min(100%, 900px); }
+.archive-back { position: fixed; top: 65px; right: 24px; z-index: 550; border: 0; padding: 8px 10px; background: rgba(255,255,255,.92); color: #555; font: 300 11px/1.4 'Inter', sans-serif; cursor: pointer; }
+.archive-back:hover, .archive-back:focus-visible { color: #111; }
+.archive-back[hidden] { display: none; }
+@media (max-width: 780px) {
+  .archive-index-content { position: relative; width: 100%; height: auto; min-height: 100dvh; padding: 100px 18px 40px; overflow: visible; }
+  .archive-right-column, .archive-right-column.detail-open { position: relative; grid-column: 1; justify-self: stretch; width: 100%; padding: 0; background: #fff; box-shadow: none; pointer-events: auto; z-index: auto; }
+  .archive-detail-section--intro { min-height: 70dvh; }
+  .archive-following .archive-detail-section--flexible, .archive-following .archive-detail-section--visual { padding: 70px 28px; }
+  .archive-hero-copy { width: min(70%, 330px); margin: 110px 28px 40px auto; }
+}
+.archive-index-content { height: auto; min-height: 100dvh; overflow: visible; }
+.archive-detail-section--intro { scroll-snap-align: none; }
+
+/* Keep flexible compositions inside one screen, even on narrow viewports. */
+.archive-following .archive-detail-section--flexible { height: 100dvh; min-height: 100dvh; overflow-y: auto; overscroll-behavior: contain; }
+.archive-following .archive-detail-blocks { max-height: 100%; }
+.archive-following .archive-detail-blocks .archive-detail-visual img { max-height: 52dvh; }
+.archive-hero-copy { max-height: calc(100dvh - 180px); overflow-y: auto; }
+.archive-detail-section--embed { position: relative; height: 100dvh; min-height: 100dvh; padding: 0; overflow: hidden; background: #111; }
+.archive-detail-section--embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; pointer-events: none; }
+.archive-detail-section--embed.is-interactive iframe { pointer-events: auto; }
+.archive-embed-controls { position: absolute; z-index: 2; left: clamp(18px, 4vw, 64px); bottom: 24px; display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
+.archive-embed-controls button, .archive-embed-controls a { border: 0; padding: 8px 10px; background: rgba(255,255,255,.92); color: #333; font: 300 11px/1.4 'Inter', sans-serif; text-decoration: none; cursor: pointer; }
+.archive-embed-controls button:hover, .archive-embed-controls a:hover { color: #000; }
+.archive-embed-controls button:focus-visible, .archive-embed-controls a:focus-visible { outline: 1px solid #333; outline-offset: 3px; }
+@media (max-width: 780px) {
+  .archive-following .archive-detail-blocks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .archive-following .archive-detail-blocks .is-wide { grid-column: 1 / -1; }
+  .archive-following .archive-detail-blocks .archive-detail-visual img { max-height: 48dvh; }
+}
+
+/* The controls remain transparent and invert against the image behind them. */
+.archive-back, .archive-detail-nav { background: transparent; color: #fff; mix-blend-mode: difference; }
+.archive-back:hover, .archive-back:focus-visible { color: #fff; }
+.archive-detail-nav button { color: #fff; opacity: .6; }
+.archive-detail-nav button[aria-current="step"], .archive-detail-nav button:hover, .archive-detail-nav button:focus-visible { color: #fff; opacity: 1; }
+.archive-detail-nav button:focus-visible { outline-color: #fff; }
+.archive-following .archive-detail-blocks.is-three-visuals { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* The final composition uses a shared frame for one or two cropped images. */
+.archive-detail-pair { display: grid; grid-template-columns: 2fr 1fr; gap: clamp(12px, 2vw, 28px); width: min(100%, 1100px); height: min(56dvh, 560px); margin-inline: auto; }
+.archive-detail-pair .archive-detail-visual { width: 100%; height: 100%; min-width: 0; }
+.archive-detail-pair .archive-detail-visual img { width: 100%; height: calc(100% - 24px); max-width: none; max-height: none; object-fit: cover; object-position: center; }
+.archive-detail-main-visual.archive-detail-visual { flex-direction: column; align-items: flex-start; justify-content: flex-end; }
+.archive-detail-main-visual.archive-detail-visual img { max-height: calc(100% - 24px); }
+
+/* Pulsar controls remain unobtrusive against the project itself. */
+.archive-embed-controls { color: #fff; mix-blend-mode: difference; }
+.archive-embed-controls button, .archive-embed-controls a { background: transparent; color: inherit; }
+.archive-embed-controls button:hover, .archive-embed-controls a:hover { color: #fff; opacity: .7; }
+.archive-embed-controls button:focus-visible, .archive-embed-controls a:focus-visible { outline-color: #fff; }
+.archive-sound-toggle { display: inline-flex; align-items: center; justify-content: center; }
+.archive-sound-toggle svg { display: block; width: 22px; height: 22px; }
+.archive-detail-section--intro { padding-inline: clamp(20px, 3vw, 48px); }
+
+/* Empreinte: the visual leads, with the text beneath it. */
+.archive-following .archive-detail-blocks.is-stacked { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+.archive-following .archive-detail-blocks.is-stacked .archive-detail-visual img { width: 100%; max-height: 48dvh; object-fit: contain; object-position: left center; }
+
+/* Give the first image a definite frame so loading cannot shrink it. */
+.archive-detail-section--intro .archive-detail-section-inner { width: min(100%, 660px); max-width: 100%; margin-inline: auto; }
+.archive-detail-main-visual { width: 100%; }
+.archive-detail-main-visual.archive-detail-visual { width: 100%; align-items: stretch; }
+.archive-detail-main-visual.archive-detail-visual img { flex: 1 1 0; width: 100%; height: 0; min-height: 0; max-height: none; object-fit: contain; object-position: left bottom; }
+.archive-detail-main-visual.archive-detail-visual figcaption { flex: 0 0 auto; }
+
+/* Centre the section 4 images themselves, independently of their captions. */
+.archive-following .archive-detail-section--visual { height: 100dvh; min-height: 100dvh; align-items: center; }
+.archive-detail-section--visual .archive-detail-visual { position: relative; }
+.archive-detail-section--visual .archive-detail-visual figcaption { position: absolute; top: 100%; left: 0; width: 100%; }
+.archive-detail-pair .archive-detail-visual img { height: 100%; }
+
+/* Keep Ubiquité's portrait and copy centred as a single composition. */
+.archive-following .archive-detail-blocks[data-project="ubiquity"] { width: min(100%, 850px); }
+.archive-detail-blocks[data-project="ubiquity"] .archive-detail-visual { display: flex; flex-direction: column; align-items: flex-end; }
+
+/* Videos follow the same framing as project images. */
+.archive-detail-visual video { display: block; width: auto; height: auto; max-width: 100%; max-height: 70vh; object-fit: contain; }
+.archive-detail-main-visual.archive-detail-visual video { flex: 1 1 0; width: 100%; height: 0; min-height: 0; max-height: none; object-fit: contain; object-position: left bottom; }
+.archive-detail-section--hero .archive-detail-visual video { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: cover; object-position: center; }
+.archive-following .archive-detail-blocks .archive-detail-visual video { max-height: 52dvh; }
+@media (max-width: 780px) { .archive-following .archive-detail-blocks .archive-detail-visual video { max-height: 48dvh; } }
+
+.archive-list-items .archive-aa-studio-start { margin-top: .8rem; }
+
+/* Sortir du cadre: keep the full landscape with restrained vertical margins. */
+.archive-detail-section--hero[data-project="sortir-du-cadre"] { background: #fff; }
+.archive-detail-section--hero[data-project="sortir-du-cadre"] .archive-detail-visual { inset: clamp(38px, 7vh, 70px) clamp(18px, 3vw, 48px); width: auto; height: auto; max-width: 1400px; margin-inline: auto; }
+.archive-detail-section--hero[data-project="sortir-du-cadre"] .archive-detail-visual img { object-fit: contain; }
+.archive-detail-section--hero[data-project="sortir-du-cadre"] .archive-hero-copy { mix-blend-mode: difference; }
+.archive-following .archive-detail-blocks[data-project="sortir-du-cadre"] { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+.archive-following .archive-detail-blocks[data-project="sortir-du-cadre"] .archive-detail-visual img { max-height: 65dvh; }
+@media (max-width: 780px) {
+  .archive-following .archive-detail-blocks[data-project="sortir-du-cadre"] { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+}
+.archive-following .archive-detail-section--visual[data-project="sortir-du-cadre"][data-section="4"] { padding: 6vh 0; }
+.archive-following .archive-detail-section--visual[data-project="sortir-du-cadre"][data-section="4"] .archive-detail-visual { width: 100%; height: 88vh; }
+.archive-following .archive-detail-section--visual[data-project="sortir-du-cadre"][data-section="4"] .archive-detail-visual img { width: 100%; height: 100%; max-height: none; object-fit: contain; object-position: center; }
+
+/* Long vertical images scroll with the page without being cropped. */
+.archive-following .archive-detail-section--long { display: block; height: 100dvh; min-height: 100dvh; overflow-y: auto; overscroll-behavior-y: auto; padding: 80px clamp(24px, 5vw, 80px); scrollbar-width: thin; }
+.archive-long-content { width: min(100%, 850px); margin-inline: auto; }
+.archive-detail-section--long .archive-detail-visual { width: 100%; margin: 0; }
+.archive-long-text { max-width: 520px; margin-top: 1.5rem; color: #555; white-space: pre-line; font: 300 13px/1.75 'Inter', sans-serif; }
+.archive-detail-section--long .archive-detail-visual img { width: 100%; height: auto; max-width: 100%; max-height: none; }
+@media (max-width: 780px) { .archive-following .archive-detail-section--long { padding: 70px 18px; } }
+
+/* Keep the Petite Ceinture panorama visible without cropping its sides. */
+.archive-detail-section--hero[data-project="petite-ceinture"] { background: #fff; }
+.archive-detail-section--hero[data-project="petite-ceinture"] .archive-detail-visual { top: 6vh; bottom: 6vh; height: auto; }
+.archive-detail-section--hero[data-project="petite-ceinture"] .archive-detail-visual img { object-fit: contain; }
+.archive-detail-section--hero[data-project="petite-ceinture"] .archive-hero-copy { mix-blend-mode: difference; }
+
+/* Section 4: centre the image frame in the viewport, not its caption. */
+.archive-following .archive-detail-section--visual { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); place-items: center; }
+.archive-following .archive-detail-section--visual > .archive-detail-visual,
+.archive-following .archive-detail-section--visual > .archive-detail-pair { align-self: center; justify-self: center; }
+.archive-following .archive-detail-section--visual > .archive-detail-visual img { max-height: 70dvh; }
+
+/* The images must fill the fixed grid row without enlarging it. */
+.archive-detail-pair { grid-template-rows: minmax(0, 1fr); min-height: 0; }
+.archive-detail-pair .archive-detail-visual { position: relative; min-height: 0; }
+.archive-detail-pair .archive-detail-visual img { position: absolute; inset: 0; width: 100%; height: 100%; max-height: none; object-fit: cover; }
+
+/* Keep Figure’s vertical video intact on a landscape screen. */
+.archive-detail-section--hero[data-project="figure"] .archive-detail-visual video,
+.archive-detail-section--hero[data-project="toron"] .archive-detail-visual video { object-fit: contain; background: #000; }
+.archive-detail-section--hero[data-project="figure"] .archive-detail-visual video { background: #fff; }
+.archive-detail-section--hero[data-project="figure"] .archive-hero-copy { mix-blend-mode: difference; }
+
+/* Shared alignment grid for the third and fourth project sections. */
+.archive-following .archive-detail-blocks { width: 100%; max-width: 1100px; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+.archive-following .archive-detail-pair { gap: clamp(28px, 4vw, 70px); }
+.archive-following .archive-detail-section--visual > .archive-detail-visual { width: min(100%, 1100px); }
+.archive-following .archive-detail-blocks > .archive-detail-visual { display: flex; flex-direction: column; align-items: flex-start; }
+.archive-following .archive-detail-blocks > .archive-detail-visual:nth-child(2) { align-items: flex-end; }
+.archive-following .archive-detail-blocks > .archive-detail-text { width: 100%; max-width: none; }
+.archive-following .archive-detail-blocks[data-project="ubiquity"] { width: 100%; max-width: 1100px; }
+.archive-following .archive-detail-blocks[data-project="ubiquity"] > .archive-detail-visual:first-child { align-items: flex-start; }
+/* Sortir du cadre keeps its wider landscape, and section 3 uses its edges. */
+.archive-following .archive-detail-section--flexible[data-project="sortir-du-cadre"] { padding-inline: 0; }
+.archive-following .archive-detail-blocks[data-project="sortir-du-cadre"] { width: min(100%, 175.5dvh); max-width: none; }
+@media (max-width: 780px) {
+  .archive-following .archive-detail-blocks { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+  .archive-following .archive-detail-blocks.is-stacked { grid-template-columns: minmax(0, 1fr); }
+  .archive-following .archive-detail-blocks.is-three-visuals { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* Give the vertical videos of Figure and Toron white breathing room. */
+.archive-detail-section--hero[data-project="figure"],
+.archive-detail-section--hero[data-project="toron"] { background: #fff; }
+.archive-detail-section--hero[data-project="figure"] .archive-detail-visual,
+.archive-detail-section--hero[data-project="toron"] .archive-detail-visual { top: clamp(52px, 8vh, 85px); bottom: clamp(52px, 8vh, 85px); height: auto; }
+.archive-detail-section--hero[data-project="figure"] .archive-detail-visual video,
+.archive-detail-section--hero[data-project="toron"] .archive-detail-visual video { object-fit: contain; background: #fff; }
+.archive-detail-section--hero[data-project="toron"] .archive-hero-copy { mix-blend-mode: difference; }
+
+
+/* Sections 3 and 4 use the same inset and the same measured visual edges. */
+.archive-following { --archive-edge-y: clamp(60px, 10dvh, 100px); --archive-edge-x: clamp(36px, 10vw, 160px); }
+.archive-following .archive-detail-section--flexible[data-project],
+.archive-following .archive-detail-section--visual[data-project][data-section="4"] { padding: var(--archive-edge-y) var(--archive-edge-x); }
+.archive-following .archive-detail-blocks[data-project] { width: min(100%, var(--archive-rail-width, 1100px)); max-width: 1100px; }
+.archive-following .archive-detail-pair { width: min(100%, 1100px); }
+.archive-following .archive-detail-section--visual[data-project][data-section="4"] > .archive-detail-visual { width: fit-content; max-width: min(100%, 1100px); height: auto; }
+.archive-following .archive-detail-section--visual[data-project][data-section="4"] > .archive-detail-visual img { display: block; width: auto; height: auto; max-width: 100%; max-height: min(56dvh, 560px); object-fit: contain; }
+.archive-following .archive-detail-section--visual[data-project="sortir-du-cadre"][data-section="4"] { padding: 6vh 0; }
+.archive-following .archive-detail-section--visual[data-project="sortir-du-cadre"][data-section="4"] > .archive-detail-visual { width: fit-content; max-width: 100%; height: auto; }
+.archive-following .archive-detail-section--visual[data-project="sortir-du-cadre"][data-section="4"] > .archive-detail-visual img { width: auto; height: auto; max-width: 100%; max-height: 88dvh; }
+.archive-following .archive-detail-section--flexible[data-project="sortir-du-cadre"] { padding: 6vh 0; }
+@media (max-width: 780px) {
+  .archive-following { --archive-edge-y: 70px; --archive-edge-x: 28px; }
+}
+
+.archive-following .archive-detail-blocks[data-project] { margin-left: var(--archive-rail-offset, auto); margin-right: auto; }
+.archive-following .archive-detail-blocks > .archive-detail-visual img,
+.archive-following .archive-detail-blocks > .archive-detail-visual video { max-height: min(56dvh, 560px); }
+
+/* Section 2 project information uses the same hierarchy for each media type. */
+.archive-detail-section--embed .archive-hero-copy { position: absolute; top: 0; right: 0; pointer-events: none; }
+.archive-detail-section--long .archive-hero-copy { width: 100%; max-height: none; margin: 0 0 2rem; color: #222; overflow: visible; }
+.archive-detail-section--long .archive-hero-copy h2 { margin: 0; }
+.archive-detail-section--hero .archive-hero-copy,
+.archive-detail-section--embed .archive-hero-copy { text-shadow: 0 1px 5px rgba(0, 0, 0, .7); }
+.archive-hero-copy h2 { font: 400 17px/1.3 'Afronut', serif; }
+
+/* Center the Sortir du cadre image-and-text compositions. */
+.archive-following .archive-detail-section--flexible[data-project="sortir-du-cadre"] .archive-detail-blocks { margin-inline: auto; }
+
+/* Raise the title and description on research entries without a cover image. */
+.archive-detail-section--intro.is-research .archive-detail-main-visual:not(.archive-detail-visual) { height: min(30vh, 300px); }
+
+/* Separate the first row of project groups from archives and research. */
+.archive-list { row-gap: clamp(36px, 6vh, 64px); }
+
+.archive-detail-section--hero[data-project="mister-garden"] { background: #fff; }
+.archive-detail-section--hero[data-project="mister-garden"] .archive-detail-visual img { object-fit: contain; }
+.archive-detail-section--hero[data-project="mister-garden"] .archive-hero-copy { mix-blend-mode: difference; }
+
+/* Align the copy with the artwork inside Basis 03's white border. */
+.archive-detail-blocks[data-project="basis"] > .archive-detail-text { margin-top: 1.15%; }
+
+.archive-detail-section--hero[data-project="square"] { background: #fff; }
+.archive-detail-section--hero[data-project="square"] .archive-detail-visual img { object-fit: contain; }
+.archive-detail-section--hero[data-project="square"] .archive-hero-copy { mix-blend-mode: difference; }
+.archive-detail-section--hero[data-project="square"] .archive-detail-visual { top: 7vh; bottom: 7vh; height: auto; }

@@ -1,0 +1,320 @@
+{
+  "la-chambre": {
+    "nom": "la chambre",
+    "texte_fr": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "texte_en": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "section2_fr": "",
+    "section2_en": ""
+  },
+  "ubiquity": {
+    "nom": "ubiquity",
+    "texte_fr": "Une installation interactive où le corps laisse des traces sur une matière numérique, pour interroger notre présence et nos interactions à travers les écrans.",
+    "texte_en": "An interactive installation in which the body leaves traces on digital matter, questioning our presence and interactions through screens.",
+    "section3_fr": "Ubiquité propose une expérience qui semble d’abord relever du jeu et de la contemplation : le corps entre dans une architecture d’écrans, agit sur une matière numérique abstraite et observe ses propres traces se déposer sur l’écran en temps réel.\n\nPourtant, cette expérience repose sur les mêmes opérations que celles qui structurent nos usages numériques quotidiens : capter, enregistrer, traiter et interpréter une présence. L’installation met ainsi en abyme les outils qu’elle emploie : la captation, préalable invisible de toute interaction, devient perceptible et fait apparaître la chaîne technique qui permet l’expérience.\n\nLe projet ne cherche pas à opposer un espace physique « réel » à un espace numérique supposément immatériel, mais à montrer leur imbrication. L’architecture technique, matérielle comme immatérielle, est assumée et rendue visible comme partie intégrante du dispositif. Les données ne sont alors plus une opération purement technique ou neutre : elles participent à la manière dont nos présences sont perçues, représentées et interprétées.",
+    "section3_en": "Ubiquity offers an experience that at first seems to be about play and contemplation: the body enters an architecture of screens, acts upon an abstract digital material and watches its own traces appear on the screen in real time.\n\nYet this experience relies on the same operations that structure our everyday use of digital technology: capturing, recording, processing and interpreting a presence. The installation thus reflects on the tools it uses: capture, the invisible prerequisite for any interaction, becomes perceptible and reveals the technical chain that makes the experience possible.\n\nRather than opposing a ‘real’ physical space to a supposedly immaterial digital space, the project reveals how they are intertwined. Its technical architecture, both material and immaterial, is acknowledged and made visible as an integral part of the installation. Data is no longer a purely technical or neutral operation: it helps shape the way our presence is perceived, represented and interpreted.",
+    "credits_photo": {
+      "ubiquité_01.png": "Baptiste Gault",
+      "ubiquité_02.png": "Baptiste Gault"
+    },
+    "section2_fr": "Présenté dans le cadre de l’exposition collective Vivement Demain #5, à l’occasion de la Paris Design Week. L’exposition est curatée par le Campus MOMADe et accueillie par le Mobilier national à la Galerie des Gobelins.",
+    "section2_en": "Presented as part of the Vivement Demain #5 group exhibition during Paris Design Week. The exhibition is curated by Campus MOMADe and hosted by the Mobilier national at the Galerie des Gobelins."
+  },
+  "windows": {
+    "nom": "windows",
+    "texte_fr": "Windows explore la rencontre entre espaces physique et numérique : des fenêtres et des projections ouvrent sur un espace dont la perspective évolue avec le déplacement du corps.",
+    "texte_en": "Windows explores the meeting of physical and digital spaces: windows and projections open onto an environment whose perspective shifts with the movement of the body.",
+    "section2_fr": "Projet de diplôme réalisé dans le cadre du Master Numérique à l’ENSAAMA Olivier de Serres, à Paris.",
+    "section2_en": "Graduation project developed as part of the Digital Design master’s programme at ENSAAMA Olivier de Serres in Paris.",
+    "section3_fr": "Windows explore la manière dont un espace numérique peut être habité et perçu comme un espace à part entière. L’installation transforme la fenêtre en un seuil entre espace physique et espace numérique : différentes ouvertures, écrans et surfaces projetées donnent accès à un même espace, qui se superpose et s’entremêle au monde physique.\n\nGrâce à un système de projection et de parallaxe, le déplacement du corps modifie la perspective sur cet environnement. Le regard n’est plus fixe : en se déplaçant, on découvre d’autres points de vue et l’espace numérique semble acquérir une profondeur et une présence dans le lieu.\n\nLa fenêtre devient ainsi plus qu’un cadre ou une surface d’affichage. Elle relie deux espaces qui se répondent, et invite à prendre conscience de la place du corps dans notre perception des environnements numériques.",
+    "section3_en": "Windows explores how a digital space can be inhabited and perceived as a space in its own right. The installation transforms the window into a threshold between physical and digital space: different openings, screens and projected surfaces provide access to the same space, which overlaps and intertwines with the physical world.\n\nThrough projection and parallax, movement changes the perspective on this environment. The viewpoint is no longer fixed: as visitors move, they discover new perspectives and the digital space seems to gain depth and presence within the room.\n\nThe window becomes more than a frame or a display surface. It connects two spaces that respond to each other, inviting visitors to consider the role of the body in how we perceive digital environments."
+  },
+  "empreinte": {
+    "nom": "empreinte",
+    "texte_fr": "À partir de dix années de traces numériques, Empreinte donne une forme spatiale au processus créatif et aux liens entre parcours de vie et pratique artistique.",
+    "texte_en": "Drawing on ten years of digital traces, Empreinte gives spatial form to the creative process and the connections between life and artistic practice.",
+    "section3_fr": "Empreinte donne à voir en image et en espace ce qui constitue le processus créatif de l’artiste à travers la visualisation de l’ensemble des traces numériques produites ces 10 dernières années.\n\nLa mise en espace de ces traces rend visible la logique itérative du processus créatif, faite d’essais, de bifurcations, de doutes et de reprises. Les liens entre les fichiers font apparaître des périodes de création et les relations entre parcours de vie et parcours artistique. L’arborescence, toujours en expansion, compose ainsi une cartographie vivante d’un processus en perpétuelle évolution.\n\nElle prend la forme d’une arborescence de fichiers se déployant dans un espace interactif, composée de mes archives numériques personnelles : expérimentations, fragments de projets, images, notes, sources d’inspiration, mais aussi photographies et traces de mes usages quotidiens du numérique.",
+    "section3_en": "Empreinte reveals the artist’s creative process through images and space, visualising the digital traces produced over the past ten years.\n\nBy giving these traces a spatial form, the installation makes visible the iterative nature of the creative process, with its experiments, changes of direction, doubts and returns. Connections between files reveal periods of creation and the relationships between life experiences and artistic practice. The ever-expanding file structure thus forms a living map of a process in constant evolution.\n\nIt takes the form of a file structure unfolding in an interactive space, made up of my personal digital archives: experiments, project fragments, images, notes and sources of inspiration, as well as photographs and traces of my everyday use of digital technology.",
+    "section2_fr": "Présenté à la Gaîté Lyrique dans le cadre de l’exposition collective Artiste n., organisée lors du festival Ét1celle avec Cop1 – Solidarités Étudiantes.",
+    "section2_en": "Presented at the Gaîté Lyrique as part of the Artiste n. group exhibition, held during the Ét1celle festival with Cop1 – Solidarités Étudiantes."
+  },
+  "recit": {
+    "nom": "recit",
+    "texte_fr": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "texte_en": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "section2_fr": "",
+    "section2_en": ""
+  },
+  "fenetre-sur-chambre": {
+    "nom": "fenêtre sur chambre",
+    "texte_fr": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "texte_en": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "section2_fr": "",
+    "section2_en": ""
+  },
+  "flux-x-line": {
+    "nom": "flux x line",
+    "texte_fr": "Extension de Flux du Collectif Scale, Flux × Line explore le contrôle gestuel d’une installation et une nouvelle relation entre le corps et la machine.",
+    "texte_en": "An extension of Collectif Scale’s Flux, Flux × Line explores gesture-based control of an installation and a new relationship between body and machine.",
+    "section2_fr": "Extension du projet Flux du Collectif Scale, consacrée au contrôle de l’installation par le geste.",
+    "section2_en": "An extension of Collectif Scale’s Flux, exploring gesture-based control of the installation.",
+    "section3_fr": "Développé comme une extension du projet Flux du Collectif Scale, Flux × Line propose un mode de contrôle gestuel de l’installation. Le corps devient une interface : ses mouvements permettent d’agir sur la machine et d’explorer une autre manière d’interagir avec le dispositif. Le projet interroge ainsi la relation entre geste, outil et réponse numérique.",
+    "section3_en": "Developed as an extension of Collectif Scale’s Flux project, Flux × Line offers a gesture-based way to control the installation. The body becomes an interface: its movements act upon the machine and invite a different way of interacting with the system. The project explores the relationship between gesture, tool and digital response."
+  },
+  "toron": {
+    "nom": "toron",
+    "texte_fr": "Participation à la production de Toron, installation du Collectif Scale.",
+    "texte_en": "Production contribution to Toron, an installation by Collectif Scale.",
+    "section3_fr": "Dans le cadre d’un stage auprès du Collectif Scale, j’ai participé à la production de Toron, présenté au Musée d’Art Moderne de Paris lors d’un événement privé. Ce travail s’inscrit dans une expérience de réalisation collective, entre préparation et mise en œuvre de l’installation.",
+    "section3_en": "During an internship with Collectif Scale, I contributed to the production of Toron, presented at the Musée d’Art Moderne de Paris during a private event. The work formed part of a collaborative process, from preparing to installing the piece.",
+    "section2_fr": "Production du Collectif Scale présentée au Musée d’Art Moderne de Paris lors d’un événement privé. Participation à sa réalisation dans le cadre d’un stage.",
+    "section2_en": "A Collectif Scale production presented at the Musée d’Art Moderne de Paris during a private event. Production contribution during an internship."
+  },
+  "figure": {
+    "nom": "figure",
+    "texte_fr": "Participation à la production en atelier de Figure, une installation du Collectif Scale.",
+    "texte_en": "Workshop production contribution to Figure, an installation by Collectif Scale.",
+    "section2_fr": "Production du Collectif Scale : participation à la fabrication en atelier dans le cadre d’un stage.",
+    "section2_en": "A Collectif Scale production: workshop fabrication contribution during an internship.",
+    "section3_fr": "Figure est une production du Collectif Scale à laquelle j’ai participé pendant sa phase de fabrication en atelier. Cette expérience m’a permis de prendre part à la réalisation collective d’une installation, au plus près des étapes de production.",
+    "section3_en": "Figure is a Collectif Scale production to which I contributed during its workshop fabrication phase. This experience brought me into the collective making of an installation and its production process."
+  },
+  "oligne-keyring": {
+    "nom": "oligne key ring",
+    "texte_fr": "Un porte-clés pensé comme un artefact autour de l’identité d’Oligne.",
+    "texte_en": "A keyring conceived as an artefact built around the identity of Oligne.",
+    "section2_fr": "",
+    "section2_en": "",
+    "section3_fr": "Oligne Keyring explore la manière dont une identité peut prendre forme dans un objet du quotidien. À travers cet artefact, les signes et l’univers d’Oligne quittent le cadre graphique pour devenir une présence matérielle, que l’on peut porter, manipuler et s’approprier.",
+    "section3_en": "Oligne Keyring explores how an identity can take shape in an everyday object. Through this artefact, the signs and world of Oligne move beyond the graphic frame to become a material presence that can be carried, handled and made one’s own."
+  },
+  "pulsar": {
+    "nom": "pulsar",
+    "texte_fr": "Pulsar est une expérience interactive mêlant phénomènes astronomiques et fragments narratifs.",
+    "texte_en": "Pulsar is an interactive experience combining astronomical phenomena and narrative fragments.",
+    "section3_fr": "Pulsar est une expérience interactive développée en p5.js, qui génère en temps réel un espace composé de particules et de phénomènes astronomiques. L’utilisateur navigue dans cet environnement et peut s’en approcher pour déclencher l’apparition de fragments narratifs.",
+    "section3_en": "Pulsar is an interactive experience developed in p5.js that generates a space made up of particles and astronomical phenomena in real time. The user navigates through this environment and can approach its elements to trigger the appearance of narrative fragments.",
+    "section2_fr": "Expérience interactive développée en p5.js, à explorer en ligne. Elle associe navigation dans un espace de particules et découverte de fragments narratifs.",
+    "section2_en": "An interactive experience developed in p5.js and available to explore online. It combines navigation through a space of particles with the discovery of narrative fragments."
+  },
+  "square": {
+    "nom": "square",
+    "texte_fr": "Square est une lampe de chevet tactile conçue à partir de chutes de profilés LED.",
+    "texte_en": "Square is a touch-sensitive bedside lamp made from offcuts of LED profiles.",
+    "section2_fr": "Lampe de chevet tactile réalisée à partir de chutes de profilés LED. Projet en cours de développement.",
+    "section2_en": "A touch-sensitive bedside lamp made from offcuts of LED profiles. Work in progress.",
+    "section3_fr": "En cours de développement, Square part de chutes de production de profilés LED pour imaginer une lampe de chevet tactile. Le projet explore le potentiel d’une matière disponible et la façon dont un geste simple peut commander la lumière, en donnant une nouvelle fonction à des éléments issus de la production.",
+    "section3_en": "Currently in development, Square starts with production offcuts of LED profiles to imagine a touch-sensitive bedside lamp. The project explores the potential of available material and how a simple gesture can control light, giving production remnants a new function."
+  },
+  "stickers-oligne": {
+    "nom": "stickers oligne",
+    "texte_fr": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "texte_en": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "section2_fr": "",
+    "section2_en": ""
+  },
+  "brutalism-vjset": {
+    "nom": "brustalism vj set",
+    "texte_fr": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "texte_en": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "section2_fr": "",
+    "section2_en": ""
+  },
+  "matheriautheque": {
+    "nom": "Itinera Senssum",
+    "texte_fr": "Itinera Senssum imagine une matériauthèque comme un lieu de recherche, de découverte et de partage autour de la matière. Finaliste du Prix Jeune Création 2024 du Mobilier national, le projet propose une identité architecturale et graphique pour la future Grande Matériauthèque du Campus des Métiers d’Arts et du Design.",
+    "texte_en": "Itinera Senssum imagines a materials library as a place for research, discovery and exchange around materials. A finalist in the Mobilier national’s 2024 Prix Jeune Création, the project proposes an architectural and graphic identity for the future Grande Matériauthèque at the Campus des Métiers d’Arts et du Design.",
+    "section3_fr": "Itinera Senssum imagine un espace d’archivage, de découverte et de partage autour de la matière.\n\nDes îlots permettent de découvrir des objets manufacturés et différentes mises en forme de matériaux, tandis que les linéaires muraux donnent accès à des milliers d’échantillons documentés. La matériauthèque devient ainsi un lieu de recherche, de veille et de découverte, où chacun peut construire son propre parcours parmi cette multitude de matières.\n\nLe projet s’inspire des logiques de la base de données pour organiser et rendre accessible cette grande quantité d’informations. Les matériaux peuvent être recherchés et comparés selon différents critères, tout en laissant place à la sérendipité : une recherche peut mener vers un autre matériau, un autre usage ou une autre caractéristique. L’objectif est de faciliter à la fois la sélection précise des matériaux et la découverte de possibilités que l’on ne serait pas nécessairement venu chercher.",
+    "section3_en": "Itinera Senssum imagines a space for archiving, discovering and sharing knowledge about materials.\n\nDisplay islands invite visitors to explore manufactured objects and different ways of shaping materials, while wall displays provide access to thousands of documented samples. The materials library becomes a place for research, observation and discovery, where everyone can find their own path through this multitude of materials.\n\nThe project draws on the logic of a database to organise this wealth of information and make it accessible. Materials can be searched and compared according to different criteria, while leaving room for serendipity: a search can lead to another material, another use or another characteristic. The aim is to facilitate both the precise selection of materials and the discovery of possibilities visitors may not have originally been looking for.",
+    "section2_fr": "Projet finaliste du Prix Jeune Création 2024 du Mobilier national, consacré à l’identité architecturale et graphique de la future Grande Matériauthèque du Campus des Métiers d’Arts et du Design.",
+    "section2_en": "Finalist project for the Mobilier national’s 2024 Prix Jeune Création, focused on the architectural and graphic identity of the future Grande Matériauthèque at the Campus des Métiers d’Arts et du Design."
+  },
+  "petite-ceinture": {
+    "nom": "petite Ceinture",
+    "texte_fr": "Pensé pour le tiers paysage de la Petite Ceinture, ce projet de DNMADe imagine une microarchitecture frugale qui prend place dans l’existant sans le détruire.",
+    "texte_en": "Developed for the Petite Ceinture’s third landscape, this DNMADe project imagines a frugal microarchitecture that inhabits the existing site without destroying it.",
+    "section2_fr": "Projet de DNMADe consacré à une intervention frugale et non destructrice dans le tiers paysage de la Petite Ceinture.",
+    "section2_en": "DNMADe project exploring a frugal, non-destructive intervention within the Petite Ceinture’s third landscape.",
+    "section3_fr": "Réalisé dans le cadre du DNMADe, ce projet s’intéresse à la Petite Ceinture comme tiers paysage, un milieu façonné par des usages et une végétation qui se développent en marge des aménagements conventionnels. Il propose une microarchitecture frugale et non destructrice, attentive à l’existant et à la manière d’intervenir dans un lieu sans effacer ce qui le constitue.",
+    "section3_en": "Developed as part of the DNMADe, this project considers the Petite Ceinture as a third landscape, shaped by uses and vegetation developing beyond conventional planning. It proposes a frugal, non-destructive microarchitecture attentive to what already exists and to how one might intervene without erasing the qualities of a place."
+  },
+  "sortir-du-cadre": {
+    "nom": "sortir du cadre",
+    "texte_fr": "Issu de ma recherche de diplôme en DNMADe sur la désobéissance végétale, Sortir du cadre explore comment les usagers peuvent se réapproprier l’espace urbain, notamment par les mobilités douces. Le projet s’inspire de la flore spontanée qui s’invite dans les interstices de la ville pour imaginer d’autres façons de la parcourir et de l’habiter.",
+    "texte_en": "Developed from my DNMADe graduation research on vegetal disobedience, Sortir du cadre explores how people can reclaim urban space, particularly through active mobility. Inspired by spontaneous vegetation taking root in the city’s overlooked spaces, the project imagines other ways of moving through and inhabiting the city.",
+    "section3_fr": "Sortir du cadre est le projet de diplôme présenté dans le cadre de mon DNMADe Design d’Espace à l’école Boulle. Il interroge la place du piéton dans les espaces urbains dominés par les circulations motorisées.\n\nLe projet prend comme point de départ la désobéissance végétale : une plante pousse à travers une fissure, contourne un obstacle, soulève un revêtement ou s’installe dans un espace qui ne lui était pas destiné. Elle ne respecte pas les limites qui lui sont imposées et finit par transformer son environnement. J’ai cherché à transposer cette logique aux déplacements humains : et si les piétons pouvaient eux aussi sortir des trajectoires qui leur sont prescrites et reprendre possession des espaces de la ville ?",
+    "section3_en": "Sortir du cadre is the graduation project I presented for my DNMADe in Space Design at École Boulle. It examines the place of pedestrians in urban spaces dominated by motor traffic.\n\nThe project takes vegetal disobedience as its starting point: a plant grows through a crack, works around an obstacle, lifts a surface or settles in a space that was not intended for it. It disregards the limits imposed on it and eventually transforms its surroundings. I sought to apply this logic to human movement: what if pedestrians, too, could step outside the routes prescribed to them and reclaim the spaces of the city?",
+    "section5_fr": "Cette réflexion s’appuie sur une analyse du territoire, de ses usages, de ses circulations et des besoins de ses usagers. Le projet imagine alors une transformation des espaces de circulation qui ne consiste plus à organiser les déplacements piétons autour des flux automobiles, mais à leur permettre de se déployer librement dans la ville. Traverser, s’arrêter, se rencontrer, occuper, contourner : les usages ordinaires deviennent les points de départ d’une nouvelle organisation spatiale. À travers une intervention multiple et volontairement manifeste, Sortir du cadre propose ainsi une réponse presque utopique à l’apaisement des centres-villes, en replaçant les usages communs et les piétons au cœur de la conception des espaces urbains.",
+    "section5_en": "This reflection is grounded in an analysis of the area, its uses, its movement patterns and the needs of its users. The project imagines a transformation of circulation spaces that no longer organises pedestrian movement around traffic, but allows people to move freely through the city. Crossing, stopping, meeting, occupying and making detours: ordinary uses become the starting points for a new spatial organisation. Through a multifaceted and deliberately visible intervention, Sortir du cadre offers an almost utopian response to calming city centres, placing shared uses and pedestrians at the heart of urban design.",
+    "section2_fr": "Projet de diplôme présenté dans le cadre du DNMADe Design d’Espace à l’École Boulle. Il interroge la place du piéton dans les espaces urbains.",
+    "section2_en": "Graduation project presented as part of the DNMADe in Space Design at École Boulle. It examines the place of pedestrians in urban spaces."
+  },
+  "basis": {
+    "nom": "basis",
+    "texte_fr": "Pour un second lieu de vente à emporter à Paris, Basis explore comment traduire l’identité graphique de la marque dans un espace architectural.",
+    "texte_en": "For a second takeaway location in Paris, Basis explores how the brand’s graphic identity can be translated into architectural space.",
+    "section2_fr": "Projet d’aménagement d’un second lieu de vente à emporter à Paris, conçu avec Eva Di-Poi à partir de plans et de modélisations 3D.",
+    "section2_en": "Design project for a second takeaway location in Paris, developed with Eva Di-Poi through plans and 3D models.",
+    "section3_fr": "Basis naît de l’univers architectural choisi pour affirmer l’identité de la marque dans un second lieu de vente à emporter à Paris, en accord avec sa charte graphique. Le projet a été conçu en collaboration avec Eva Di-Poi, à partir de plans et de modélisations 3D permettant d’explorer différentes propositions d’aménagement.",
+    "section3_en": "Basis grew out of the architectural direction chosen to express the brand’s identity in a second takeaway location in Paris, in keeping with its visual identity. Designed in collaboration with Eva Di-Poi, the project used plans and 3D models to explore different interior layouts."
+  },
+  "mister-garden": {
+    "nom": "mister Garden",
+    "texte_fr": "Un carnet de concept rassemble les principes graphiques et architecturaux de Mister Garden et accompagne leur adaptation aux différentes typologies de boutiques.",
+    "texte_en": "A concept book brings together Mister Garden’s graphic and architectural principles and guides their adaptation to different types of shops.",
+    "section2_fr": "Carnet de concept réunissant les chartes graphique et architecturale de Mister Garden, accompagné de documents et de dessins pour le projet de Saint-Ouen.",
+    "section2_en": "A concept book bringing together Mister Garden’s graphic and architectural guidelines, with documents and drawings for the Saint-Ouen project.",
+    "section3_fr": "Réalisation d’un carnet de concept réunissant les éléments de la charte graphique et architecturale de Mister Garden selon les différentes typologies de boutiques. Le travail comprend également la préparation de documents administratifs et de dessins pour le projet de Saint-Ouen.",
+    "section3_en": "Creation of a concept book bringing together the elements of Mister Garden’s graphic and architectural identity for its different types of locations. The work also included preparing administrative documents and drawings for the Saint-Ouen project."
+  },
+  "villa-seurat": {
+    "nom": "villa Seurat (2020)",
+    "texte_fr": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "texte_en": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "section2_fr": "",
+    "section2_en": ""
+  },
+  "papier-ciseaux": {
+    "nom": "Papier, ciseaux",
+    "texte_fr": "Pierre, feu, ciseaux explore la matérialité de la pierre meulière à travers le papier et la pyrogravure.",
+    "texte_en": "Pierre, feu, ciseaux explores the materiality of millstone through paper and pyrography.",
+    "legende_02_fr": "Légende de l’image",
+    "legende_02_en": "Image caption",
+    "section2_fr": "Recherche autour de la pierre meulière, réalisée en papier kraft et pyrogravure. Format : 160 × 50 cm.",
+    "section2_en": "An exploration of millstone in kraft paper and pyrography. Dimensions: 160 × 50 cm.",
+    "section3_fr": "Comment repenser la matérialité de la pierre meulière par d’autres moyens ? Pierre, feu, ciseaux traduit cette recherche dans une réalisation de 160 × 50 cm associant papier kraft et pyrogravure. Le projet explore les qualités visuelles et sensibles de la pierre à travers le travail du papier et les traces laissées par le feu.",
+    "section3_en": "How can the materiality of millstone be reimagined through other means? Pierre, feu, ciseaux translates this investigation into a 160 × 50 cm work combining kraft paper and pyrography. The project explores the stone’s visual and sensory qualities through paper and the marks left by fire."
+  },
+  "photoreportage-jmw-studio": {
+    "nom": "Photoreportage JMW Studio",
+    "texte_fr": "Un reportage photographique au sein de l’atelier JMW Studio, au plus près du travail du verre et de la fabrication de pièces et de luminaires.",
+    "texte_en": "A photographic report from inside JMW Studio, following the work of glassblowing and the production of pieces and light fixtures.",
+    "legendes_photo": {
+      "JMW_01.png": {
+        "fr": "",
+        "en": ""
+      },
+      "JMW_02.png": {
+        "fr": "",
+        "en": ""
+      },
+      "JMW_03.png": {
+        "fr": "",
+        "en": ""
+      },
+      "JMW_04.png": {
+        "fr": "",
+        "en": ""
+      },
+      "JMW_05.png": {
+        "fr": "",
+        "en": ""
+      },
+      "JMW_06.png": {
+        "fr": "",
+        "en": ""
+      }
+    },
+    "section2_fr": "Reportage photographique réalisé à Paris, dans l’atelier de soufflage de verre et d’assemblage bronze de Jeremy Maxwell Wintrebert et de son équipe.",
+    "section2_en": "A photographic report made in Paris at the glassblowing and bronze assembly studio of Jeremy Maxwell Wintrebert and his team.",
+    "section3_fr": "Observations et reportage photographique réalisés au sein de l’atelier de soufflage de verre. Suivi de la réalisation de pièces pour de futures expositions et de nombreux luminaires.",
+    "section3_en": "Observations and a photographic report made in the glassblowing studio, documenting the production of pieces for future exhibitions and numerous light fixtures."
+  },
+  "la-danseuse": {
+    "nom": "La danseuse",
+    "texte_fr": "À partir de brins d’osier écartés de la production vannière, La danseuse compose une sculpture aux formes gracieuses et à l’équilibre mystérieux.",
+    "texte_en": "Made from willow shoots discarded by basketry production, La danseuse is a sculpture of graceful forms and mysterious balance.",
+    "section2_fr": "",
+    "section2_en": "",
+    "section3_fr": "Cette expérimentation est née d’une première rencontre avec le travail de l’osier et d’une attention portée aux rebuts : les brins ramifiés exclus des productions vannières. Assemblés, ces brins aux formes gracieuses deviennent une sculpture manifeste à l’équilibre mystérieux.",
+    "section3_en": "This experiment grew out of a first encounter with wickerwork and an interest in its discarded material: the branching shoots excluded from basketry production. Assembled together, these graceful branches become a sculptural statement with a mysterious balance."
+  },
+  "chantier-participatif": {
+    "nom": "Chantier Participatif",
+    "texte_fr": "Dans le parc de Richelieu, un chantier participatif réunit étudiants et encadrants autour de la conception d’une passerelle tissée en osier.",
+    "texte_en": "In the grounds of Richelieu, a participatory workshop brings students and organisers together to design a woven willow footbridge.",
+    "legendes_photo": {
+      "RICHELIEU_01.png": {
+        "fr": "",
+        "en": ""
+      },
+      "RICHELIEU_02.png": {
+        "fr": "",
+        "en": ""
+      },
+      "RICHELIEU_03.png": {
+        "fr": "",
+        "en": ""
+      },
+      "RICHELIEU_04.png": {
+        "fr": "",
+        "en": ""
+      },
+      "RICHELIEU_05.png": {
+        "fr": "",
+        "en": ""
+      },
+      "RICHELIEU_06.png": {
+        "fr": "",
+        "en": ""
+      }
+    },
+    "section2_fr": "Chantier participatif encadré par Construir’Archi, réalisé avec les élèves de CentraleSupélec et de l’ENSAPLV dans le parc de Richelieu, en Indre-et-Loire.",
+    "section2_en": "Participatory workshop led by Construir’Archi, alongside students from CentraleSupélec and ENSAPLV, in the grounds of Richelieu in Indre-et-Loire.",
+    "section3_fr": "Chantier participatif autour de la conception d’une passerelle tissée en osier, encadré par Construir’Archi aux côtés des élèves de CentraleSupélec et de l’ENSAPLV, dans le parc de Richelieu (37).",
+    "section3_en": "A participatory workshop to design a woven willow footbridge, led by Construir’Archi alongside students from CentraleSupélec and ENSAPLV, in the grounds of Richelieu (Indre-et-Loire)."
+  },
+  "sauvegarde": {
+    "nom": "Sauvegarde",
+    "texte_fr": "Sauvegarde collecte et archive les chutes des ateliers de l’École Boulle pour en faire le point de départ de nouvelles formes et de nouveaux usages.",
+    "texte_en": "Sauvegarde collects and catalogues offcuts from École Boulle’s workshops as a starting point for new forms and uses.",
+    "section3_fr": "Sauvegarde naît de la collecte de chutes de production issues des ateliers de l’École Boulle. Ces fragments sont archivés selon leur provenance, leur matière, leur mise en forme, leur poids et leurs dimensions.\n\nDe ce travail découle une méthode de conception qui invite à partir d’une matière existante ayant perdu toute fonction, pour imaginer de nouvelles formes et lui retrouver une place dans notre quotidien.",
+    "section3_en": "Sauvegarde begins with the collection of production offcuts from the workshops of École Boulle. These fragments are catalogued according to their origin, material, manufacturing process, weight and dimensions.\n\nFrom this work emerges a design method that starts with existing material that has lost its function, imagining new forms and finding it a place in everyday life.",
+    "section2_fr": "",
+    "section2_en": ""
+  },
+  "tissages": {
+    "nom": "Tissages",
+    "texte_fr": "Du petit échantillon au brise-vue, Tissages explore les associations de matières et de couleurs à travers le lin et le cuir perforé.",
+    "texte_en": "From a small sample to a privacy screen, Tissages explores combinations of material and colour through linen and perforated leather.",
+    "section2_fr": "",
+    "section2_en": "",
+    "section3_fr": "Ce projet commence par la création d’une trame tissée de 16 × 8 cm, pour expérimenter différentes esthétiques et associations de matières. Une trame orthogonale ponctuée d’événements colorés devient ensuite un tissage brise-vue en fil de lin non traité, structuré par des matrices de cuir perforées.",
+    "section3_en": "The project begins with a 16 × 8 cm woven sample, exploring different aesthetics and combinations of materials. An orthogonal grid punctuated by bursts of colour then becomes a woven privacy screen made of untreated linen thread and structured by perforated leather modules."
+  },
+  "pdf-memoire-dnmade": {
+    "nom": "pdf memoire dnmade",
+    "texte_fr": "Désobéissance végétale explore la flore spontanée en milieu urbain et la manière dont elle peut nourrir une autre conception des espaces de la ville.",
+    "texte_en": "Désobéissance végétale explores spontaneous urban flora and how it can inform another approach to the design of city spaces.",
+    "section2_fr": "",
+    "section2_en": "",
+    "section3_fr": "Désobéissance végétale est un mémoire de recherche consacré à la flore spontanée dans l’espace urbain. Il interroge la place accordée au végétal dans la ville, entre fonctions pratiques et recherche esthétique, puis s’intéresse au tiers paysage et à la flore qui s’installe hors des espaces qui lui sont assignés. Cette recherche nourrit une réflexion sur d’autres manières de concevoir les espaces urbains.",
+    "section3_en": "Désobéissance végétale is a research dissertation devoted to spontaneous flora in urban space. It examines the place given to vegetation in the city, between practical functions and aesthetic ideals, then considers the third landscape and plants that grow beyond the spaces assigned to them. The research informs a reflection on other ways of designing urban spaces."
+  },
+  "analyse-site-diplome": {
+    "nom": "analyse de site, diplome",
+    "texte_fr": "Réalisé en amont du diplôme de DNMADe, ce dossier analyse les espaces et les usages du centre d’Ivry-sur-Seine et des Étoiles d’Ivry.",
+    "texte_en": "Prepared ahead of the DNMADe graduation project, this document analyses the spaces and uses of central Ivry-sur-Seine and Les Étoiles d’Ivry.",
+    "section2_fr": "",
+    "section2_en": "",
+    "section3_fr": "Réalisé avec Arnaud Bourganel dans le cadre du diplôme de DNMADe, ce dossier rassemble une analyse du centre d’Ivry-sur-Seine et du centre Jeanne Hachette, aux Étoiles d’Ivry. Il étudie l’histoire du territoire, sa composition et ses enjeux urbains, ainsi que ses habitants, ses pôles et ses usages. Ce travail constitue une étape de compréhension du site et nourrit les orientations du projet de diplôme.",
+    "section3_en": "Produced with Arnaud Bourganel as part of the DNMADe graduation project, this document brings together an analysis of central Ivry-sur-Seine and the Jeanne Hachette centre at Les Étoiles d’Ivry. It examines the area’s history, urban composition and challenges, as well as its inhabitants, activity hubs and uses. This work forms a basis for understanding the site and informing the graduation project."
+  },
+  "pdf-memoire-dsaa2": {
+    "nom": "pdf memoire dsaa2",
+    "texte_fr": "Habiter l’entre deux mondes interroge les conditions d’un espace numérique habitable et les possibilités de se le réapproprier.",
+    "texte_en": "Habiter l’entre deux mondes examines what makes digital space habitable and how it might be reclaimed.",
+    "section2_fr": "Mémoire de recherche réalisé en Master 2, DSAA mention Numérique, à l’ENSAAMA Olivier de Serres, sous la direction d’Étienne Minet, Éric Sandillon et Laurence Hétier.",
+    "section2_en": "Research dissertation written for the second year of the DSAA in Digital Design at ENSAAMA Olivier de Serres, supervised by Étienne Minet, Éric Sandillon and Laurence Hétier.",
+    "section3_fr": "Habiter l’entre deux mondes : territorialiser le flux, vers une poétique de l’espace numérique est un mémoire de recherche consacré à notre manière d’habiter les espaces numériques. Il envisage les pratiques quotidiennes — naviguer, partager ou laisser des traces — comme des manières de parcourir et de transformer un milieu, en continuité avec nos expériences physiques.\n\nÀ partir des notions de corps, de profil et de territoire, le mémoire questionne les conditions de cet habiter, puis examine comment les logiques industrielles et de captation influencent les parcours, les usages et les possibilités d’appropriation. Il explore enfin des contre-espaces et des pratiques susceptibles d’ouvrir une autre relation au flux numérique, fondée sur la présence, la mémoire et le récit.",
+    "section3_en": "Habiter l’entre deux mondes: Territorialising the Flow, Towards a Poetics of Digital Space is a research dissertation about how we inhabit digital spaces. It considers everyday practices — navigating, sharing and leaving traces — as ways of moving through and transforming an environment, in continuity with our physical experiences.\n\nStarting from the ideas of body, profile and territory, the dissertation examines the conditions of inhabiting digital space and how industrial systems and data capture shape paths, uses and possibilities for appropriation. It then explores counter-spaces and practices that might open another relationship to digital flows, grounded in presence, memory and narrative."
+  },
+  "quercus": {
+    "nom": "quercus",
+    "texte_fr": "Participation à la recherche et à la production en atelier de Quercus, installation du Collectif Scale.",
+    "texte_en": "Research and workshop production contribution to Quercus, an installation by Collectif Scale.",
+    "section2_fr": "",
+    "section2_en": "",
+    "section3_fr": "Quercus est la dernière installation du Collectif Scale. J’ai participé à sa phase de recherche et développement ainsi qu’à sa production en atelier, en contribuant aux étapes de mise au point et de fabrication du projet.",
+    "section3_en": "Quercus is the latest installation by Collectif Scale. I contributed to its research and development and its workshop production, taking part in the project’s development and fabrication stages."
+  }
+}

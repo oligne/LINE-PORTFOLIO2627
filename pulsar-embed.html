@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pulsar</title>
+  <base href="https://oligne.github.io/Pulsar/">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Pulsar's scene audio uses HTML Audio objects. Keep them muted until the
+    // portfolio explicitly enables sound, including sounds created later.
+    (function () {
+      let muted = true;
+      const tracks = new Set();
+      const NativeAudio = window.Audio;
+      function PortfolioAudio(...args) {
+        const track = new NativeAudio(...args);
+        track.muted = muted;
+        tracks.add(track);
+        return track;
+      }
+      PortfolioAudio.prototype = NativeAudio.prototype;
+      Object.setPrototypeOf(PortfolioAudio, NativeAudio);
+      window.Audio = PortfolioAudio;
+      window.addEventListener('message', (event) => {
+        if (event.source !== window.parent || event.origin !== window.location.origin || event.data?.type !== 'pulsar:set-muted') return;
+        muted = Boolean(event.data.muted);
+        tracks.forEach((track) => { track.muted = muted; });
+        if (!muted) {
+          const latest = Array.from(tracks).pop();
+          if (latest?.paused && latest.currentSrc) latest.play().catch(() => {});
+        }
+      });
+    }());
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/addons/p5.sound.min.js"></script>
+  <script defer src="js/sketch.js"></script>
+  <script defer src="js/scenes.js"></script>
+</head>
+<body><main id="canvas-container"></main></body>
+</html>
