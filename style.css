@@ -7,6 +7,9 @@
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
+/* Default scale, equivalent to roughly one browser zoom step back. */
+html { zoom: 0.9; }
+
 body {
   font-family: 'Inter', sans-serif;
   font-weight: 300;
